@@ -1,0 +1,36 @@
+:root {
+    --subdivisao-size: 70px;
+    --peca-size: 50px;
+    --peca2-size: 50px;
+}
+
+.subdivisao {
+    width: var(--subdivisao-size);
+    height: var(--subdivisao-size);
+    background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.preta {
+    background-color: #000;
+}
+
+.branca {
+    background-color: #fff;
+}
+
+.peca {
+    width: var(--peca-size);
+    height: var(--peca-size);
+    border-radius: 50%;
+    background-color: red;
+}
+
+.peca2 {
+    width: var(--peca2-size);
+    height: var(--peca2-size);
+    border-radius: 50%;
+    background-color: blue;
+}
